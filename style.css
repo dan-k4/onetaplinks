@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light dark;
+  --background: #fff;
+  --text: #0e0f11;
+  --sub: #6b6d73;
+  --line: #e8e8ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #000;
+    --text: #f5f5f6;
+    --sub: #9a9ca3;
+    --line: #242528;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto;
+  padding: 28px 20px 72px;
+  max-width: 680px;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.8 system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+:lang(en) { line-height: 1.65; }
+header { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+header img { display: block; width: 36px; height: 36px; border-radius: 8px; }
+header a { margin-left: auto; padding: 10px 0; font-weight: 400; }
+h1 { margin: 36px 0 20px; font-size: 28px; line-height: 1.35; }
+h2 { margin: 28px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 18px; line-height: 1.5; }
+p, ul, ol { margin: 0 0 12px; }
+ul, ol { padding-left: 1.3em; }
+li { margin-bottom: 6px; }
+a { color: inherit; text-underline-offset: 3px; }
+.mail { margin-bottom: 36px; font-size: 18px; font-weight: 600; }
+details { border-top: 1px solid var(--line); }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { display: flex; align-items: center; gap: 12px; padding: 14px 0; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; margin: -4px 4px 0 auto; width: 8px; height: 8px; border: solid var(--sub); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+details > :last-child { margin-bottom: 20px; }
+details[open] summary::after { margin-top: 4px; transform: rotate(-135deg); }
+footer { margin-top: 36px; color: var(--sub); font-size: 14px; }
+/* 公開する前に決める所 */
+mark { padding: 0 2px; background: #ffe45c; color: #0e0f11; }
